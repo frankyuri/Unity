@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6aabca9f9e8c2a745853f436cff7bcd3, type: 3}
+  m_Name: Mine
+  m_EditorClassIdentifier: Assembly-CSharp::UndergroundCatEmpire.RoomData
+  roomType: 1
+  displayName: "\u7F50\u7F50\u7926\u5751"
+  description: "\u4E3B\u8981\u7522\u51FA\u7F50\u7F50"
+  maxLevel: 5
+  levelValues:
+  - 1
+  - 3
+  - 7
+  - 15
+  - 30
+  buildCost: 50
+  baseUpgradeCost: 50
